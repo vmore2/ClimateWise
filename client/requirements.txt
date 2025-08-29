@@ -1,0 +1,7 @@
+requests
+SQLAlchemy
+feedparser
+python-dateutil
+pandas
+tqdm
+python-dotenv
